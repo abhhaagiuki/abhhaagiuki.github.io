@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m豆传媒映画_华语短剧映画厂牌_原创影像内容平台</title>
+<meta name="description" content="m豆传媒映画是专注华语原创短剧与品牌影像的映画厂牌，提供剧本孵化、拍摄制作、后期调色与全渠道发行服务，年度出品作品四十余部。">
+<meta name="keywords" content="m豆传媒映画,短剧映画,原创影像,华语短剧厂牌,品牌影像制作">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.m-dou-media.example/">
+<meta property="og:title" content="m豆传媒映画_华语短剧映画厂牌_原创影像内容平台">
+<meta property="og:description" content="m豆传媒映画专注华语原创短剧与品牌影像，覆盖剧本孵化、拍摄、后期与发行全流程。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "m豆传媒映画",
+  "alternateName": "M豆传媒映画",
+  "url": "https://www.m-dou-media.example/",
+  "logo": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=60",
+  "description": "m豆传媒映画是专注华语原创短剧与品牌影像的映画厂牌，提供从剧本孵化到全渠道发行的完整制作服务。",
+  "foundingDate": "2019-04-18",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://weibo.example/mdou",
+    "https://space.bilibili.example/mdou"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1b3aa8;
+  --accent:#ff7a45;
+  --ink:#1a2233;
+  --ink-2:#4a5468;
+  --line:#dde3ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(26,34,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;color:var(--brand-deep);
+}
+.logo .dot{
+  width:22px;height:22px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+nav.main ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.main a{
+  font-size:.95rem;color:var(--ink-2);font-weight:600;padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+nav.main a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16224a 0%,#26459e 55%,#3a63c9 100%);
+  color:#fff;padding:5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(255,122,69,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  color:#e6ecff;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  padding:.3rem .85rem;border-radius:99px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.3;font-weight:800;margin-bottom:1rem}
+.hero h1 span{color:#ffc9a8}
+.hero p{color:#d8e1fb;font-size:1.02rem;max-width:34rem;margin-bottom:1.8rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ff9163;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffc9a8;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#bfcdf5}
+
+/* ---------- section base ---------- */
+section{padding:4.2rem 0}
+.sec-head{max-width:720px;margin-bottom:2.2rem}
+.sec-head .tag{
+  color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.35;margin:.4rem 0 .7rem;font-weight:800}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+.alt{background:#eef2fb}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d0f5}
+.card .thumb{overflow:hidden;aspect-ratio:16/10;background:#dfe6f6}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;font-weight:800;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-2)}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.chip{
+  font-size:.74rem;font-weight:700;color:var(--brand-deep);background:#e8eefc;
+  padding:.2rem .6rem;border-radius:99px;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.7rem;font-size:.8rem;color:#6b768c}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;align-items:center}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1.05rem;border-radius:99px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:99px;padding:.5rem 1rem;font-size:.88rem;
+  min-width:11rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,91,234,.15)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.5rem 1.1rem;
+  font-size:.86rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* ---------- about / timeline ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-grid figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-text h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.35;margin-bottom:.9rem;font-weight:800}
+.about-text p{color:var(--ink-2);margin-bottom:.9rem;font-size:.98rem}
+.about-list li{
+  position:relative;padding-left:1.5rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.95rem;
+}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:8px;height:8px;border-radius:50%;
+  background:var(--accent);
+}
+.timeline{margin-top:2.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.tl-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.tl-item strong{display:block;color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.3rem}
+.tl-item span{font-size:.86rem;color:var(--ink-2)}
+
+/* ---------- services ---------- */
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.service{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.service:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.service .ico{
+  width:44px;height:44px;border-radius:12px;background:#e8eefc;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+.service h3{font-size:1.02rem;font-weight:800;margin-bottom:.45rem}
+.service p{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- interaction row ---------- */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:grid;grid-template-columns:220px 1fr;gap:1.4rem;margin-bottom:1.3rem;
+}
+.article img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{font-size:1.1rem;font-weight:800;margin-bottom:.5rem}
+.article p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:99px;padding:.35rem .85rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f3f6ff}
+.act[data-on="true"]{background:#fff1e9;border-color:#ffb489;color:#d9551e}
+
+/* ---------- faq ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .22s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);padding-bottom:1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,#1b3aa8,#2f5bea 60%,#4a78e8);
+  color:#fff;text-align:center;padding:3.4rem 0;border-radius:0;
+}
+.cta h2{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;margin-bottom:.7rem}
+.cta p{color:#d5dffb;max-width:40rem;margin:0 auto 1.6rem;font-size:.98rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  border:0;border-radius:99px;padding:.7rem 1.2rem;font-size:.9rem;min-width:16rem;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+.cta-form button{
+  border:0;background:var(--accent);color:#fff;border-radius:99px;padding:.7rem 1.6rem;
+  font-size:.92rem;font-weight:800;cursor:pointer;transition:background .2s;
+}
+.cta-form button:hover{background:#ff9163}
+
+/* ---------- footer ---------- */
+footer.site{background:#141b2e;color:#a9b4cc;padding:3rem 0 1.5rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:800}
+footer.site li{margin-bottom:.5rem}
+footer.site a:hover{color:#fff}
+.foot-brand p{margin-top:.7rem;line-height:1.7}
+.foot-bottom{border-top:1px solid #262f47;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,91,234,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1a2233;color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.86rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.8rem 4%;
+    box-shadow:0 12px 24px rgba(26,34,51,.1);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  header.site{position:sticky}
+  .nav-bar{position:relative}
+  .hero{padding:3.4rem 0 3rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats div strong{font-size:1.25rem}
+  section{padding:3rem 0}
+  .grid{grid-template-columns:1fr}
+  .service-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .timeline{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-form input{min-width:0;width:100%}
+  .cta-form button{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="m豆传媒映画首页">
+      <span class="dot" aria-hidden="true"></span>m豆传媒映画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">映画作品</a></li>
+        <li><a href="#about">厂牌介绍</a></li>
+        <li><a href="#services">制作能力</a></li>
+        <li><a href="#news">映画动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作洽谈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">华语原创短剧 · 品牌影像</span>
+        <h1 id="hero-title">m豆传媒映画：把<span>好故事</span>拍成能被记住的影像</h1>
+        <p>m豆传媒映画是一家以原创短剧为核心的内容厂牌，从剧本孵化、实地拍摄、后期调色到全渠道发行形成闭环。我们相信影像的价值来自真实的情绪与克制的表达，这也是每一部 m豆传媒映画 作品坚持的创作准则。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览映画作品</a>
+          <a class="btn btn-ghost" href="#contact">预约项目洽谈</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>42</strong><span>年度出品部数</span></div>
+          <div><strong>7</strong><span>年内容创作经验</span></div>
+          <div><strong>18</strong><span>合作品牌客户</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="m豆传媒映画拍摄现场，摄影机与灯光设备正在布设" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Selected Works</span>
+        <h2 id="works-title">m豆传媒映画作品集</h2>
+        <p>按题材筛选 m豆传媒映画 的原创短剧与品牌影像，覆盖都市情感、职场群像、非遗纪实与品牌故事四大方向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn" data-cat="all" aria-pressed="true">全部作品</button>
+        <button class="filter-btn" data-cat="city" aria-pressed="false">都市情感</button>
+        <button class="filter-btn" data-cat="work" aria-pressed="false">职场群像</button>
+        <button class="filter-btn" data-cat="doc" aria-pressed="false">非遗纪实</button>
+        <button class="filter-btn" data-cat="brand" aria-pressed="false">品牌影像</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品名称或题材" aria-label="搜索映画作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 9 部作品在架展示，点击上方标签可切换题材。</p>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-cat="city" data-keyword="夏日 末班车 都市 情感 短剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490122417551-6ee9691429d0?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画短剧《夏日末班车》的都市夜景拍摄画面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《夏日末班车》</h3>
+            <p>十二集都市短剧，讲述末班地铁上两个陌生人的六次相遇，以长镜头与自然光完成情绪递进。</p>
+            <div class="chips"><span class="chip">都市情感</span><span class="chip">12集</span></div>
+            <div class="card-meta"><span>2026 · 导演林砚</span><span>评分 8.9</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work" data-keyword="玻璃 工位 职场 群像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画职场短剧《玻璃工位》的办公室群像镜头" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《玻璃工位》</h3>
+            <p>聚焦三线城市写字楼里的年轻团队，用一天时间完成从融资到解散的完整叙事，节奏克制。</p>
+            <div class="chips"><span class="chip">职场群像</span><span class="chip">9集</span></div>
+            <div class="card-meta"><span>2026 · 导演周牧</span><span>评分 8.6</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keyword="蓝染 非遗 纪实 影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画非遗纪实《蓝染工房》中的手工染布细节" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《蓝染工房》</h3>
+            <p>记录一位曾经历三次搬迁的蓝染师傅，用三年时间拍完一套完整工序，被多家影展收录。</p>
+            <div class="chips"><span class="chip">非遗纪实</span><span class="chip">6集</span></div>
+            <div class="card-meta"><span>2025 · 导演陈默</span><span>评分 9.1</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keyword="山茶 烘焙 品牌 影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画为山茶烘焙品牌拍摄的产品视频场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《山茶与面粉》</h3>
+            <p>为本地烘焙品牌打造的年度品牌片，用一天的面包出炉过程串联三代店员的记忆片段。</p>
+            <div class="chips"><span class="chip">品牌影像</span><span class="chip">3分钟</span></div>
+            <div class="card-meta"><span>2026 · 导演苏青</span><span>评分 8.7</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keyword="空号 都市 情感 短剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画短剧《空号》的夜晚街景主视觉" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《空号》</h3>
+            <p>以一通始终无人接听的电话为线索，展开关于告别与等待的八集都市情感短剧。</p>
+            <div class="chips"><span class="chip">都市情感</span><span class="chip">8集</span></div>
+            <div class="card-meta"><span>2025 · 导演林砚</span><span>评分 8.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work" data-keyword="第一份 报表 职场 短剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画职场短剧《第一份报表》的桌面与文件特写" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《第一份报表》</h3>
+            <p>新人入职第一个月的六个夜晚，用近乎纪录的镜头语言还原职场初期的紧张与成长。</p>
+            <div class="chips"><span class="chip">职场群像</span><span class="chip">6集</span></div>
+            <div class="card-meta"><span>2025 · 导演周牧</span><span>评分 8.3</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keyword="旧钟楼 非遗 纪实 影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画纪实短片《旧钟楼》拍摄的老城钟楼外景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《旧钟楼》</h3>
+            <p>跟拍一位钟表修复师四个月的日常工作，记录他为一台停走三十年的座钟重新上弦的过程。</p>
+            <div class="chips"><span class="chip">非遗纪实</span><span class="chip">5集</span></div>
+            <div class="card-meta"><span>2024 · 导演陈默</span><span>评分 8.8</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keyword="海风 民宿 品牌 影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画为海风民宿拍摄的海岸线品牌影像画面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《海风民宿》</h3>
+            <p>为滨海民宿品牌制作的四支系列短片，以潮汐时间表作为叙事结构，呈现慢节奏旅居生活。</p>
+            <div class="chips"><span class="chip">品牌影像</span><span class="chip">4支</span></div>
+            <div class="card-meta"><span>2026 · 导演苏青</span><span>评分 8.5</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keyword="第二个 清晨 都市 情感 短剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="m豆传媒映画短剧《第二个清晨》的清晨城市街角画面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《第二个清晨》</h3>
+            <p>一对合租室友在失语与和解之间反复，全片以清晨六点的固定机位串联，共十集。</p>
+            <div class="chips"><span class="chip">都市情感</span><span class="chip">10集</span></div>
+            <div class="card-meta"><span>2026 · 导演林砚</span><span>评分 8.9</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="m豆传媒映画后期机房内的调色监看屏与工作台" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <span class="tag" style="color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.16em;">ABOUT</span>
+          <h2 id="about-title">关于 m豆传媒映画</h2>
+          <p>m豆传媒映画成立于 2019 年，是一家以原创短剧为根基、同时服务品牌影像的映画厂牌。团队由编剧、导演、摄影、剪辑与调色五个核心小组构成，常态保持二十余人的创作编制，能够在同一周期内并行推进三到四个项目。</p>
+          <p>我们不做流量式的拼接叙事，而是把力气花在剧本打磨与现场调度上。m豆传媒映画 的每一部作品都要经过三轮剧本围读、两轮样片评估与一次内部试映，确保成片在情绪表达上站得住。</p>
+          <ul class="about-list">
+            <li>自建剧本库，累计储备成熟短剧文本一百三十余个</li>
+            <li>配备完整摄影与灯光设备，支持四机位同步拍摄</li>
+            <li>拥有独立调色与混音工位，交付周期可控</li>
+            <li>与多家视频平台建立稳定发行合作</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item"><strong>2019</strong><span>m豆传媒映画在杭州成立，首批上线三部都市短剧</span></div>
+        <div class="tl-item"><strong>2022</strong><span>组建纪实单元，开始非遗题材的长期跟拍计划</span></div>
+        <div class="tl-item"><strong>2025</strong><span>年度出品突破三十五部，品牌影像业务正式独立</span></div>
+        <div class="tl-item"><strong>2026</strong><span>年度出品四十二部，建立华东区域签约导演池</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Capabilities</span>
+        <h2 id="services-title">m豆传媒映画的四条制作线</h2>
+        <p>从创意立项到成片交付，m豆传媒映画 提供可拆分的模块化服务，也可承接整包制作。</p>
+      </div>
+      <div class="service-grid">
+        <div class="service">
+          <div class="ico">01</div>
+          <h3>剧本孵化</h3>
+          <p>基于选题会与三轮围读建立文本，明确人物弧线与每集钩子，平均孵化周期三周。</p>
+        </div>
+        <div class="service">
+          <div class="ico">02</div>
+          <h3>现场拍摄</h3>
+          <p>自有摄影、灯光与收音班组，支持外景跟组与棚拍切换，单日有效拍摄时长达九小时。</p>
+        </div>
+        <div class="service">
+          <div class="ico">03</div>
+          <h3>后期制作</h3>
+          <p>包含剪辑、调色、混音与字效打包，统一工程规范，确保跨平台画质一致性。</p>
+        </div>
+        <div class="service">
+          <div class="ico">04</div>
+          <h3>发行运营</h3>
+          <p>按平台属性定制切条与封面策略，配合上线节点完成分发与数据复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS + interactions -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Journal</span>
+        <h2 id="news-title">映画动态与创作手记</h2>
+        <p>m豆传媒映画 的立项消息、拍摄花絮与幕后解析，持续更新。收藏与点赞状态会在当前页面即时反馈。</p>
+      </div>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70" alt="m豆传媒映画剧组在街头进行跟拍工作的现场记录" loading="lazy">
+        <div>
+          <h3>m豆传媒映画启动 2027 年度短剧征集</h3>
+          <p>2027 年度征集以「城市里的微小善意」为母题，面向编剧与导演开放投稿。入选项目将获得 m豆传媒映画 提供的全流程制作支持与发行资源对接，首批十个项目计划于次年春季进入筹备期。</p>
+          <div class="actions">
+            <button class="act" type="button" data-act="like" data-count="126">👍 有帮助 <span class="num">126</span></button>
+            <button class="act" type="button" data-act="fav">☆ 收藏</button>
+            <button class="act" type="button" data-act="copy">🔗 复制链接</button>
+            <button class="act" type="button" data-act="share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?auto=format&fit=crop&w=600&q=70" alt="m豆传媒映画调色师在工作站上进行画面色彩校对的场景" loading="lazy">
+        <div>
+          <h3>幕后解析：《夏日末班车》为什么只用自然光</h3>
+          <p>导演林砚在六次遇见的结构里刻意放弃了补光，把整部短剧的色温交给城市本身的夜景与地铁车厢的冷白。调色阶段只做了轻微的暗部提亮与高光压制，让画面保留现场的真实噪点。</p>
+          <div class="actions">
+            <button class="act" type="button" data-act="like" data-count="84">👍 有帮助 <span class="num">84</span></button>
+            <button class="act" type="button" data-act="fav">☆ 收藏</button>
+            <button class="act" type="button" data-act="copy">🔗 复制链接</button>
+            <button class="act" type="button" data-act="share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="m豆传媒映画非遗纪实项目《蓝染工房》的拍摄机位与染缸" loading="lazy">
+        <div>
+          <h3>《蓝染工房》完成三年跟拍，进入影展送审</h3>
+          <p>这部由陈默执导的六集纪实作品，完整记录了一位蓝染师傅从采蓝草到入缸成布的三十余道工序。拍摄期间团队累计跟随工期一百二十天，留存素材超过两百小时，目前正进入影展送审与平台排播准备阶段。</p>
+          <div class="actions">
+            <button class="act" type="button" data-act="like" data-count="203">👍 有帮助 <span class="num">203</span></button>
+            <button class="act" type="button" data-act="fav">☆ 收藏</button>
+            <button class="act" type="button" data-act="copy">🔗 复制链接</button>
+            <button class="act" type="button" data-act="share">分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于 m豆传媒映画的常见问题</h2>
+        <p>以下是合作方与创作者最常咨询的几个问题，点击标题即可展开。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">m豆传媒映画承接哪些类型的项目？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们主要承接原创短剧、品牌影像与纪实短片三类项目。短剧以六至十二集为主，单集时长三到五分钟；品牌影像包含产品片、品牌故事片与系列化内容；纪实方向侧重工艺、手艺人与地方文化题材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">从立项到成片交付大约需要多长时间？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规短剧项目的完整周期在八到十二周之间，其中剧本孵化约三周，拍摄两到三周，后期制作三到四周。品牌影像项目周期通常在四到六周，纪实类长线跟拍项目则按实际拍摄计划另行约定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">m豆传媒映画会接受个人创作者的投稿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。我们每年开放两轮年度征集，接收短剧剧本大纲与导演作品集。通过初筛的项目会进入围读环节，由内容组与导演组共同评估叙事完整度与可执行性，入选项目可获得制作资源与发行渠道对接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品版权与发行渠道如何约定？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>版权归属与发行范围在项目启动前以书面协议明确。m豆传媒映画 既支持制作服务模式，也可以参与联合出品模式。发行渠道覆盖主流视频平台与社交媒体端，具体分发策略会结合题材与目标受众确定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">与 m豆传媒映画 一起做下一个项目</h2>
+      <p>留下你的联系方式与项目简述，我们的制片与内容团队会在两个工作日内回复，并提供初步的拍摄方案与预算区间参考。</p>
+      <form class="cta-form" id="ctaForm">
+        <input type="email" id="ctaEmail" placeholder="请输入你的邮箱" aria-label="联系邮箱" required>
+        <button type="submit">提交合作意向</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>m豆传媒映画</h4>
+        <p>专注华语原创短剧与品牌影像的映画厂牌，以剧本、现场与后期三端协同，持续输出有情绪重量的作品。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#works">映画作品</a></li>
+          <li><a href="#about">厂牌介绍</a></li>
+          <li><a href="#services">制作能力</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#works">都市情感短剧</a></li>
+          <li><a href="#works">非遗纪实影像</a></li>
+          <li><a href="#works">品牌故事片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@m-dou-media.example</li>
+          <li>制片咨询：工作日 10:00–18:30</li>
+          <li>制作基地：杭州 · 创意园区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 m豆传媒映画 · 保留所有权利</span>
+      <span>本站内容均为 m豆传媒映画 原创，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- mobile nav ---------- */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- works filter + search ---------- */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.getAttribute('data-cat') === activeCat);
+      var kw = (card.getAttribute('data-keyword') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var textOk = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var catName = activeCat === 'all' ? '全部题材' : '';
+    if(activeCat !== 'all'){
+      filterBtns.forEach(function(b){
+        if(b.getAttribute('data-cat') === activeCat) catName = b.textContent;
+      });
+    }
+    filterNote.textContent = '当前筛选：' + catName + (q ? '，关键词「' + q + '」' : '') + '，共找到 ' + shown + ' 部作品。';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.length === 0) applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* ---------- faq accordion ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!expanded){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- article actions ---------- */
+  document.querySelectorAll('.article .act').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var type = btn.getAttribute('data-act');
+      if(type === 'like'){
+        var on = btn.getAttribute('data-on') === 'true';
+        var numEl = btn.querySelector('.num');
+        var base = parseInt(btn.getAttribute('data-count'),10);
+        btn.setAttribute('data-on', on ? 'false' : 'true');
+        numEl.textContent = on ? base : base + 1;
+        showToast(on ? '已取消点赞' : '感谢你的认可，已点赞');
+      } else if(type === 'fav'){
+        var favOn = btn.getAttribute('data-on') === 'true';
+        btn.setAttribute('data-on', favOn ? 'false' : 'true');
+        btn.textContent = favOn ? '☆ 收藏' : '★ 已收藏';
+        showToast(favOn ? '已取消收藏' : '已加入收藏，可在个人列表查看');
+      } else if(type === 'copy'){
+        var link = location.href.split('#')[0];
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制到剪贴板'); });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = link; document.body.appendChild(ta); ta.select();
+          try{ document.execCommand('copy'); }catch(err){}
+          document.body.removeChild(ta);
+          showToast('链接已复制到剪贴板');
+        }
+      } else if(type === 'share'){
+        if(navigator.share){
+          navigator.share({title: document.title, url: location.href}).catch(function(){});
+        } else {
+          showToast('请复制地址栏链接分享给好友');
+        }
+      }
+    });
+  });
+
+  /* ---------- cta form ---------- */
+  var form = document.getElementById('ctaForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail');
+    var v = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    form.reset();
+    showToast('合作意向已提交，我们会尽快联系你');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  /* ---------- nav active state ---------- */
+  var sections = ['works','about','services','news','faq','contact'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive);
+  setActive();
+})();
+</script>
+</body>
+</html>
